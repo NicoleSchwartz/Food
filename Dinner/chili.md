@@ -49,6 +49,7 @@
 * Can be soy-free
 
 ## Attempts
+* 2026-12-05 3/4 c dried beans, 1/2c TVP
 * 2021-10-20 onion, cardamom, 1 large clove garlic + 1 tsp dry
 * 3-21-19 - 1 lb beef, 1 large onion, 14oz kidney beans, 14oz pinto beans, 28oz tomatoes, 2 heaping Tbl tomato paste, 213ml tomato sauce (13 ml short), 1 beef bullion, 5 cloves garlic, 1.5 tsp salt, 2 Tbl cumin, 1 Tbl coco, 1 Tbl chilli powder - went OK needed more chilli powder
 * tried maple syrup, went over well
